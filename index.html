@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumit Tech Portfolio - Web Developer Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#D4AF37',
+                        secondary: '#000000',
+                        accent: '#FFD700'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-black text-yellow-400">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-black/90 backdrop-blur-md shadow-sm z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <h1 class="text-2xl font-bold text-primary"> Sumit Tech Portfolio</h1>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" class="nav-link">Home</a>
+                        <a href="#about" class="nav-link">About</a>
+                        <a href="#skills" class="nav-link">Skills</a>
+                        <a href="#projects" class="nav-link">Projects</a>
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-600 hover:text-primary">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="mobile-nav-link">Home</a>
+                <a href="#about" class="mobile-nav-link">About</a>
+                <a href="#skills" class="mobile-nav-link">Skills</a>
+                <a href="#projects" class="mobile-nav-link">Projects</a>
+                <a href="#contact" class="mobile-nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center bg-gradient-to-br from-gray-900 to-black pt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="mb-8">
+                <img src="img/img.png" alt="Sumit Tech Portfolio Logo" class="w-32 h-32 rounded-full mx-auto mb-6 border-4 border-primary shadow-lg object-cover">
+            </div>
+            <h1 class="text-5xl md:text-7xl font-bold text-yellow-400 mb-6">
+                Hi, I'm <span class="text-primary">Sumit</span>
+            </h1>
+            <h2 class="text-2xl md:text-3xl text-yellow-300 mb-8">
+                Full Stack Web Developer
+            </h2>
+            <p class="text-lg text-yellow-300 mb-12 max-w-3xl mx-auto">
+                I create beautiful, functional, and user-friendly web applications that solve real-world problems. 
+                Passionate about clean code and exceptional user experiences.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#projects" class="bg-primary hover:bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105 shadow-lg">
+                    View My Work
+                </a>
+                <a href="#contact" class="border-2 border-primary text-primary hover:bg-primary hover:text-white px-8 py-3 rounded-lg font-semibold transition-all duration-300 transform hover:scale-105">
+                    Get In Touch
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-yellow-400 mb-4">About Me</h2>
+                <div class="w-24 h-1 bg-primary mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h3 class="text-2xl font-semibold text-yellow-400 mb-6">Who I Am</h3>
+                    <p class="text-yellow-300 mb-6 leading-relaxed">
+                        I'm a passionate web developer with a strong foundation in modern web technologies. 
+                        I love turning ideas into reality through clean, efficient code and intuitive user interfaces.
+                    </p>
+                    <p class="text-yellow-300 mb-6 leading-relaxed">
+                        With experience in both frontend and backend development, I create full-stack solutions 
+                        that are scalable, maintainable, and deliver exceptional user experiences.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                                                                <div class="flex items-center text-yellow-300">
+                            <i class="fas fa-map-marker-alt text-primary mr-2"></i>
+                            <span>Barnala, Punjab</span>
+                        </div>
+                        <div class="flex items-center text-yellow-300">
+                            <i class="fas fa-envelope text-primary mr-2"></i>
+                            <span>ss032317@gmail.com</span>
+                        </div>
+                        <div class="flex items-center text-yellow-300">
+                            <i class="fas fa-phone text-primary mr-2"></i>
+                            <span>+91 8558020718</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-gray-800 p-8 rounded-lg border border-yellow-600">
+                    <h3 class="text-2xl font-semibold text-yellow-400 mb-6">My Journey</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-semibold mr-4 mt-1">1</div>
+                            <div>
+                                <h4 class="font-semibold text-yellow-400">Started Learning</h4>
+                                <p class="text-yellow-300 text-sm">Began my journey with HTML, CSS, and JavaScript</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-semibold mr-4 mt-1">2</div>
+                            <div>
+                                <h4 class="font-semibold text-yellow-400">Advanced Skills</h4>
+                                <p class="text-yellow-300 text-sm">Mastered React, Node.js, and modern frameworks</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-primary text-white rounded-full w-8 h-8 flex items-center justify-center text-sm font-semibold mr-4 mt-1">3</div>
+                            <div>
+                                <h4 class="font-semibold text-yellow-400">Professional Growth</h4>
+                                <p class="text-yellow-300 text-sm">Building real-world applications and solving complex problems</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-yellow-400 mb-4">Skills & Technologies</h2>
+                <div class="w-24 h-1 bg-primary mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Frontend Skills -->
+                <div class="bg-gray-900 p-8 rounded-lg shadow-lg border border-yellow-600">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-palette text-4xl text-primary mb-4"></i>
+                        <h3 class="text-2xl font-semibold text-yellow-400">Frontend</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-300">HTML/CSS</span>
+                            <div class="w-24 bg-gray-200 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-300">JavaScript</span>
+                            <div class="w-24 bg-gray-700 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-300">React</span>
+                            <div class="w-24 bg-gray-700 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-300">Tailwind CSS</span>
+                            <div class="w-24 bg-gray-700 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-300">Wordpress</span>
+                            <div class="w-24 bg-gray-700 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                                <!-- Backend Skills -->
+                <div class="bg-gray-900 p-8 rounded-lg shadow-lg border border-yellow-600">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-server text-4xl text-primary mb-4"></i>
+                        <h3 class="text-2xl font-semibold text-yellow-400">Backend</h3>
+                    </div>
+                    <div class="space-y-3">
+                       
+                       
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-300">SQL</span>
+                            <div class="w-24 bg-gray-700 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-300">Wordpress</span>
+                            <div class="w-24 bg-gray-700 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 70%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                                <!-- Tools & Others -->
+                <div class="bg-gray-900 p-8 rounded-lg shadow-lg border border-yellow-600">
+                    <div class="text-center mb-6">
+                        <i class="fas fa-tools text-4xl text-primary mb-4"></i>
+                        <h3 class="text-2xl font-semibold text-yellow-400">Tools & Others</h3>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-300">Git</span>
+                            <div class="w-24 bg-gray-700 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                       
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-300">Figma</span>
+                            <div class="w-24 bg-gray-700 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span class="text-yellow-300">Wordpress</span>
+                            <div class="w-24 bg-gray-700 rounded-full h-2">
+                                <div class="bg-primary h-2 rounded-full" style="width: 80%"></div>
+                            </div>
+                        </div>
+                         
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-yellow-400 mb-4">Featured Projects</h2>
+                <div class="w-24 h-1 bg-primary mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 border border-yellow-600">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-purple-500 flex items-center justify-center">
+                        <i class="fas fa-shopping-cart text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-yellow-400 mb-2">E-Commerce Platform</h3>
+                        <p class="text-yellow-300 mb-4">A full-stack e-commerce application with user authentication, payment integration, and admin dashboard.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-sm rounded-full">React</span>
+                            <span class="px-3 py-1 bg-green-100 text-green-800 text-sm rounded-full">HTML</span>
+                            <span class="px-3 py-1 bg-yellow-100 text-yellow-800 text-sm rounded-full">CSS</span>
+                            <span class="px-3 py-1 bg-yellow-100 text-yellow-800 text-sm rounded-full">JavaScript</span>
+                            <span class="px-3 py-1 bg-yellow-100 text-yellow-800 text-sm rounded-full">Jquary</span>
+                            <span class="px-3 py-1 bg-yellow-100 text-yellow-800 text-sm rounded-full">wordpress</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="https://spicenatural.netlify.app" target="_blank" rel="noopener noreferrer" class="text-primary hover:text-blue-600 font-semibold">Live Demo</a>
+                            <a href="https://github.com/sumitkk220-dot/spice-natural..git" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:te  xt-gray-800 font-semibold">GitHub</a>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 border border-yellow-600">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-blue-500 flex items-center justify-center">
+                        <i class="fas fa-tasks text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-yellow-400 mb-2">Task Management App</h3>
+                        <p class="text-yellow-300 mb-4">A collaborative task management application with real-time updates, drag-and-drop functionality, and team collaboration.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-sm rounded-full">Vue.js</span>
+                            <span class="px-3 py-1 bg-green-100 text-green-800 text-sm rounded-full">Firebase</span>
+                            <span class="px-3 py-1 bg-purple-100 text-purple-800 text-sm rounded-full">Tailwind</span>
+                            <span class="px-3 py-1 bg-100 text-yellow-800 text-sm rounded-full"></span>
+                            <span class="px-3 py-1 bg-100 text-yellow-800 text-sm rounded-full"></span>
+                            <span class="px-3 py-1 bg-100 text-yellow-800 text-sm rounded-full"></span>
+                            <span class="px-3 py-1 bg-100 text-yellow-800 text-sm rounded-full"></span>
+                            <span class="px-3 py-1 bg-100 text-yellow-800 text-sm rounded-full"></span>
+                            <span class="px-3 py-1 bg-100 text-yellow-800 text-sm rounded-full"></span>
+                            <span class="px-3 py-1 bg-100 text-yellow-800 text-sm rounded-full"></span>
+                            <span class="px-3 py-1 bg-100 text-yellow-800 text-sm rounded-full"></span>
+                            <span class="px-3 py-1 bg-100 text-yellow-800 text-sm rounded-full"></span>
+                            <span class="px-3 py-1 bg-100 text-yellow-800 text-sm rounded-full"></span>
+                            <span class="px-3 py-1 bg-100 text-yellow-800 text-sm rounded-full"></span>
+                            <span class="px-3 py-1 bg-100 text-yellow-800 text-sm rounded-full"></span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="#" class="text-primary hover:text-blue-600 font-semibold">Live Demo</a>
+                            <a href="#" class="text-gray-600 hover:text-gray-800 font-semibold">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 border border-yellow-600">
+                    <div class="h-48 bg-gradient-to-br from-purple-400 to-pink-500 flex items-center justify-center">
+                        <i class="fas fa-chart-line text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-yellow-400 mb-2">Analytics Dashboard</h3>
+                        <p class="text-yellow-300 mb-4">A comprehensive analytics dashboard with interactive charts, data visualization, and real-time metrics tracking.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-sm rounded-full">Angular</span>
+                            <span class="px-3 py-1 bg-green-100 text-green-800 text-sm rounded-full">D3.js</span>
+                            <span class="px-3 py-1 bg-red-100 text-red-800 text-sm rounded-full">Express</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="#" class="text-primary hover:text-blue-600 font-semibold">Live Demo</a>
+                            <a href="#" class="text-gray-600 hover:text-gray-800 font-semibold">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    <section id="projects" class="py-20 bg-black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-yellow-400 mb-4">Education Projects</h2>
+                <div class="w-24 h-1 bg-primary mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 border border-yellow-600">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-purple-500 flex items-center justify-center">
+                        <i class="fas fa-shopping-cart text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-gray-900 mb-2">Immigration and study Visa</h3>
+                        <p class="text-gray-600 mb-4">A full-stack Immigration and study Visa application .</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-sm rounded-full">React</span>
+                            <span class="px-3 py-1 bg-green-100 text-green-800 text-sm rounded-full">HTML</span>
+                            <span class="px-3 py-1 bg-yellow-100 text-yellow-800 text-sm rounded-full">Tailwind CSS</span>
+                            <span class="px-3 py-1 bg-yellow-100 text-yellow-800 text-sm rounded-full">JavaScript</span>
+                            <span class="px-3 py-1 bg-yellow-100 text-yellow-800 text-sm rounded-full">Jquary</span>
+                            
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="https://karanveerimmigration.netlify.app" target="_blank" rel="noopener noreferrer" class="text-primary hover:text-blue-600 font-semibold">Live Demo</a>
+                            <a href="https://github.com/sumitkk220-dot/Karanveer-Immigartion.git" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:te  xt-gray-800 font-semibold">GitHub</a>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 border border-yellow-600">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-blue-500 flex items-center justify-center">
+                        <i class="fas fa-tasks text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-yellow-400 mb-2">Clone Law Coaching</h3>
+                        <p class="text-yellow-300 mb-4">Full stack web application with fulll authenticas and other features.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-sm rounded-full">React</span>
+                            <span class="px-3 py-1 bg-green-100 text-green-800 text-sm rounded-full">HTML</span>
+                            <span class="px-3 py-1 bg-yellow-100 text-yellow-800 text-sm rounded-full">Tailwind CSS</span>
+                            <span class="px-3 py-1 bg-yellow-100 text-yellow-800 text-sm rounded-full">JavaScript</span>
+                            <span class="px-3 py-1 bg-yellow-100 text-yellow-800 text-sm rounded-full">Jquary</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="https://github.com/sumitkk220-dot/Clone-law-coaching.git" target="_blank" rel="noopener noreferrer" class="text-primary hover:text-blue-600 font-semibold">Live Demo</a>
+                            <a href="https://github.com/sumitkk220-dot/Clone-law-coaching.git" target="_blank" rel="noopener noreferrer" class="text-gray-600 hover:text-gray-800 font-semibold">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-gray-800 rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300 border border-yellow-600">
+                    <div class="h-48 bg-gradient-to-br from-purple-400 to-pink-500 flex items-center justify-center">
+                        <i class="fas fa-chart-line text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold text-yellow-400 mb-2">Spice Natural</h3>
+                        <p class="text-yellow-300 mb-4">A comprehensive analytics dashboard with interactive charts, data visualization, and real-time metrics tracking.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="px-3 py-1 bg-blue-100 text-blue-800 text-sm rounded-full">React</span>
+                            <span class="px-3 py-1 bg-green-100 text-green-800 text-sm rounded-full">HTML</span>
+                            <span class="px-3 py-1 bg-yellow-100 text-yellow-800 text-sm rounded-full">Tailwind CSS</span>
+                            <span class="px-3 py-1 bg-yellow-100 text-yellow-800 text-sm rounded-full">JavaScript</span>
+                            <span class="px-3 py-1 bg-yellow-100 text-yellow-800 text-sm rounded-full">Jquary</span>
+                            <span class="px-3 py-1 bg-yellow-100 text-yellow-800 text-sm rounded-full">Wordprss</span>
+                        </div>
+                        <div class="flex gap-3">
+                            <a href="https://github.com/sumitkk220-dot/spice-natural..git" target="_blank" rel="noopener noreferrer" class="text-primary hover:text-blue-600 font-semibold">Live Demo</a>
+                            <a href="https://spicenatural.netlify.app" target="_blank" class="text-gray-600 hover:text-gray-800 font-semibold">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+
+        <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-yellow-400 mb-4">Get In Touch</h2>
+                <div class="w-24 h-1 bg-primary mx-auto mb-4"></div>
+                <p class="text-yellow-300 text-lg max-w-2xl mx-auto">
+                    Ready to start a project or just want to chat? I'd love to hear from you!
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Contact Information -->
+                <div class="lg:col-span-1">
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-2xl border border-yellow-600 h-full">
+                        <h3 class="text-2xl font-bold text-yellow-400 mb-6 flex items-center">
+                            <i class="fas fa-handshake text-primary mr-3"></i>
+                            Let's Connect
+                        </h3>
+                        <p class="text-yellow-300 mb-8 leading-relaxed text-lg">
+                            I'm always excited to discuss new opportunities, collaborate on projects, or just have a friendly chat about web development.
+                        </p>
+                        
+                        <!-- Contact Details -->
+                        <div class="space-y-6 mb-8">
+                            <div class="flex items-center group">
+                                <div class="bg-gradient-to-r from-primary to-yellow-500 text-white p-4 rounded-xl mr-4 shadow-lg group-hover:scale-110 transition-transform duration-300">
+                                    <i class="fas fa-envelope text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-yellow-400 text-lg">Email</h4>
+                                    <p class="text-yellow-300 hover:text-primary transition-colors duration-300">
+                                        <a href="mailto:ss032317@gmail.com">ss032317@gmail.com</a>
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center group">
+                                <div class="bg-gradient-to-r from-primary to-yellow-500 text-white p-4 rounded-xl mr-4 shadow-lg group-hover:scale-110 transition-transform duration-300">
+                                    <i class="fas fa-phone text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-yellow-400 text-lg">Phone</h4>
+                                    <p class="text-yellow-300 hover:text-primary transition-colors duration-300">
+                                        <a href="tel:+918558020718">+91 8558020718</a>
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center group">
+                                <div class="bg-gradient-to-r from-primary to-yellow-500 text-white p-4 rounded-xl mr-4 shadow-lg group-hover:scale-110 transition-transform duration-300">
+                                    <i class="fas fa-map-marker-alt text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-yellow-400 text-lg">Location</h4>
+                                    <p class="text-yellow-300">Barnala, Punjab, India</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Social Links -->
+                        <div class="border-t border-yellow-600 pt-6">
+                            <h4 class="font-bold text-yellow-400 mb-4 text-lg">Follow Me</h4>
+                            <div class="flex space-x-4">
+                                <a href="https://github.com/sumitkk220-dot" target="_blank" rel="noopener noreferrer" 
+                                   class="bg-gray-700 hover:bg-primary text-white p-3 rounded-xl transition-all duration-300 transform hover:scale-110 hover:shadow-lg">
+                                    <i class="fab fa-github text-xl"></i>
+                                </a>
+                                <a href="#" class="bg-gray-700 hover:bg-blue-600 text-white p-3 rounded-xl transition-all duration-300 transform hover:scale-110 hover:shadow-lg">
+                                    <i class="fab fa-linkedin text-xl"></i>
+                                </a>
+                                <a href="#" class="bg-gray-700 hover:bg-blue-400 text-white p-3 rounded-xl transition-all duration-300 transform hover:scale-110 hover:shadow-lg">
+                                    <i class="fab fa-twitter text-xl"></i>
+                                </a>
+                                <a href="#" class="bg-gray-700 hover:bg-pink-500 text-white p-3 rounded-xl transition-all duration-300 transform hover:scale-110 hover:shadow-lg">
+                                    <i class="fab fa-instagram text-xl"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="lg:col-span-2">
+                    <div class="bg-gray-800 p-8 rounded-xl shadow-2xl border border-yellow-600 h-full">
+                        <div class="text-center mb-8">
+                            <h3 class="text-2xl font-bold text-yellow-400 mb-2">Send Me a Message</h3>
+                            <p class="text-yellow-300">I'll get back to you as soon as possible!</p>
+                        </div>
+                        
+                        <form id="contact-form" class="space-y-6">
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="name" class="block text-sm font-bold text-yellow-400 mb-3">Full Name *</label>
+                                    <input type="text" id="name" name="name" required 
+                                           class="w-full px-4 py-4 border-2 border-yellow-600 rounded-xl focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300 bg-gray-700 text-yellow-300 placeholder-yellow-500/50"
+                                           placeholder="Enter your full name">
+                                </div>
+                                <div>
+                                    <label for="email" class="block text-sm font-bold text-yellow-400 mb-3">Email Address *</label>
+                                    <input type="email" id="email" name="email" required 
+                                           class="w-full px-4 py-4 border-2 border-yellow-600 rounded-xl focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300 bg-gray-700 text-yellow-300 placeholder-yellow-500/50"
+                                           placeholder="Enter your email">
+                                </div>
+                            </div>
+                            
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="phone" class="block text-sm font-bold text-yellow-400 mb-3">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone" 
+                                           class="w-full px-4 py-4 border-2 border-yellow-600 rounded-xl focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300 bg-gray-700 text-yellow-300 placeholder-yellow-500/50"
+                                           placeholder="Enter your phone number">
+                                </div>
+                                <div>
+                                    <label for="subject" class="block text-sm font-bold text-yellow-400 mb-3">Subject *</label>
+                                    <input type="text" id="subject" name="subject" required 
+                                           class="w-full px-4 py-4 border-2 border-yellow-600 rounded-xl focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300 bg-gray-700 text-yellow-300 placeholder-yellow-500/50"
+                                           placeholder="What's this about?">
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="message" class="block text-sm font-bold text-yellow-400 mb-3">Message *</label>
+                                <textarea id="message" name="message" rows="6" required 
+                                          class="w-full px-4 py-4 border-2 border-yellow-600 rounded-xl focus:ring-2 focus:ring-primary focus:border-transparent transition-all duration-300 bg-gray-700 text-yellow-300 placeholder-yellow-500/50 resize-none"
+                                          placeholder="Tell me about your project or inquiry..."></textarea>
+                            </div>
+                            
+                            <div class="flex items-center justify-between pt-4">
+                                <p class="text-yellow-400 text-sm">
+                                    <i class="fas fa-info-circle mr-2"></i>
+                                    All fields marked with * are required
+                                </p>
+                                <button type="submit" 
+                                        class="bg-gradient-to-r from-primary to-yellow-500 hover:from-yellow-500 hover:to-primary text-white py-4 px-8 rounded-xl font-bold text-lg transition-all duration-300 transform hover:scale-105 hover:shadow-2xl flex items-center">
+                                    <i class="fas fa-paper-plane mr-2"></i>
+                                    Send Message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="mb-8">
+                <h3 class="text-2xl font-bold text-primary mb-4">Sumit Tech Portfolio</h3>
+                <p class="text-yellow-300 max-w-md mx-auto">
+                    Creating digital experiences that make a difference. 
+                    Let's build something amazing together.
+                </p>
+            </div>
+            <div class="border-t border-yellow-600 pt-8">
+                <p class="text-yellow-300">&copy; 2024 Sumit. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-primary hover:bg-blue-600 text-white p-3 rounded-full shadow-lg transition-all duration-300 opacity-0 invisible">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
